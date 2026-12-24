@@ -1,0 +1,17 @@
+# Скомпилированные файлы
+*.class
+*.jar
+out/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# ОС
+.DS_Store
+Thumbs.db
