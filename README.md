@@ -52,23 +52,7 @@ java HexChess
 | `HumanPlayer.java` | Игрок-человек |
 | `ComputerPlayer.java` | Компьютер: поиск negamax с альфа-бета отсечением |
 
-## Иерархия классов
 
-```
-Piece (абстрактный)
-├── SlidingPiece (абстрактный)
-│   ├── Rook
-│   ├── Bishop
-│   └── Queen
-├── LeapingPiece (абстрактный)
-│   ├── Knight
-│   └── King
-└── Pawn
-
-Player (интерфейс)
-├── HumanPlayer
-└── ComputerPlayer
-```
 
 ## Принципы ООП в проекте
 
