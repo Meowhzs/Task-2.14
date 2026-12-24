@@ -19,8 +19,8 @@
 Нужна JDK 11 или новее.
 
 ```bash
-javac -encoding UTF-8 *.java
-java HexChess
+javac -encoding UTF-8 -d out src/*.java
+java -cp out HexChess
 ```
 
 Или откройте проект в IntelliJ IDEA, положите файлы в `src` и запустите `HexChess.java`.
